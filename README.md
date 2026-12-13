@@ -1,1 +1,1 @@
-# NX-NAIM-boss-
+# GUILD_GLORY_APK_FILE_V1
